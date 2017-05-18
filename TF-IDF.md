@@ -1,3 +1,3 @@
 ## TF-IDF（Term Frequency - Inverse Document Frequency）
 以下為簡單概念教學網址:
-https://drive.google.com/file/d/0B4rlWa2S_JMBZmF2MWN3dFgxUVU/view?usp=sharing
+https://drive.google.com/file/d/0B4rlWa2S_JMBajdrZ1dWM0ktN2M/view?usp=sharing
