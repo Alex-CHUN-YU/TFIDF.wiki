@@ -1,5 +1,5 @@
 ## Welcome to the TF-IDF wiki!
-有任何問題歡迎反映^^
+透過73句來進行計算TF-IDF之運用，有任何問題歡迎反映^^
 
 ### Eclipse 編碼如有問題請參照:
 * File -> Properties > Resource >> Text file encoding >> UTF-8
