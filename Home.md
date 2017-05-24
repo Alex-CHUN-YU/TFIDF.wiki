@@ -1,6 +1,6 @@
 ## Welcome to the TF-IDF wiki!
 有任何問題歡迎反映^^
 
-### Eclipse 編碼如有問題請參照:
+# Eclipse 編碼如有問題請參照:
 File -> Properties > Resource >> Text file encoding >> UTF-8
-Windows -> Preferences >> Workspace >> Text file encoding >> MS950
+Windows -> Preferences >> General >> Workspace >> Text file encoding >> MS950 ... 
