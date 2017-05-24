@@ -1,5 +1,5 @@
 ## Welcome to the TF-IDF wiki!
-TF-IDF是資訊檢索(Information Retrieval)與文字挖掘(Text Mining)的常用加權技術，這裡透過台哥大哥大簡單問答73句，來進行計算TF-IDF之運用，有任何問題歡迎反映^^
+TF-IDF是資訊檢索(Information Retrieval)與文字挖掘(Text Mining)的常用加權技術，這裡透過台哥大簡單問答73句，來進行計算TF-IDF之運用，有任何問題歡迎反映^^
 
 ### Eclipse 編碼如有問題請參照:
 * File -> Properties > Resource >> Text file encoding >> UTF-8
